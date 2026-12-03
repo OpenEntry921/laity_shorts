@@ -36,3 +36,24 @@ PR을 수동 병합하고 기존 Cloudtype 배포를 마친 뒤, 새 링크를 �
 
     신사모에서 「우리 교회에 무슨 일이 일어나고 있을까요?」 영상을 공유합니다.
     https://port-0-laity-shorts-mv4itaiva5851d33.sel3.cloudtype.app/?reel=sinsamo
+
+## 다섯 번째 릴스 · 우리가 사랑하는 교회
+
+| 항목 | 값 |
+| --- | --- |
+| ID | `fundraising` |
+| 원본 보관 경로 | `public/videos/fundraising.mp4` |
+| 포스터 경로 | `public/posters/fundraising.jpg` |
+| 영상 | 55.541667초, 576 × 720, H.264, AAC 오디오 포함, 1,955,727바이트 |
+| 원본 SHA-256 | `b2603bb7d7e0a9d2bc08b01416e79d9b0f448af17617b9877399459d5166f6e4` |
+
+수동 병합 및 Cloudtype 배포 후 기본 주소에서 기존 네 편 다음에 새 영상이 보이는지 확인합니다. 아래 전용 주소는 PC와 휴대전화에서 직접 열어 포스터와 재생을 확인합니다. 새로고침하거나 위아래로 스와이프해도 같은 영상 한 편만 표시되는지 확인합니다. 기존 네 전용 링크도 각각 열어 해당 영상이 재생되는지 확인합니다.
+
+배포본 확인 시 같은 호스트의 `/posters/fundraising.jpg`가 `image/jpeg`로, `/videos/fundraising.mp4`가 `video/mp4`로 응답하는지 확인합니다. 받은 MP4의 SHA-256을 위 값과 비교하고 `Range: bytes=0-1023` 요청에 HTTP 206이 오는지 확인합니다.
+
+### 모금 안내 문자 초안
+
+    성도님들께 모금 안내 영상을 공유합니다. 교회 회복을 위한 법적 대응에 필요한 비용을 함께 마련하고자 합니다. 참여는 각자의 형편과 뜻에 따라 자율적으로 결정해 주세요.
+    https://port-0-laity-shorts-mv4itaiva5851d33.sel3.cloudtype.app/?reel=fundraising
+
+발송 전 기존 문자에 사용한 수신 거부 안내를 그대로 마지막 줄에 붙입니다. 저장소에서 기존 문구를 확인할 수 없으므로 실제 발송본에서 복사합니다.

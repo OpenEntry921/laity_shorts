@@ -9,3 +9,7 @@
     bottom: max(8%, 24px);
     transform: translateX(-50%);
 }
+
+.clip[data-reel="fundraising"] .play {
+    left: calc(50% + min(33%, 25vh));
+}

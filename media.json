@@ -74,5 +74,24 @@
     "audio": [
       "aac"
     ]
+  },
+  {
+    "id": "fundraising",
+    "source_name": "5번째릴스.mp4",
+    "label": "우리가 사랑하는 교회",
+    "reel_id": "fundraising",
+    "video": "fundraising.mp4",
+    "poster": "fundraising.jpg",
+    "published": true,
+    "send_date": "2026-12-03",
+    "duration": 55.541667,
+    "bytes": 1955727,
+    "sha256": "b2603bb7d7e0a9d2bc08b01416e79d9b0f448af17617b9877399459d5166f6e4",
+    "width": 576,
+    "height": 720,
+    "video_codec": "h264",
+    "audio": [
+      "aac"
+    ]
   }
 ]
